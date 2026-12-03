@@ -1,6 +1,0 @@
-ДЗ:
-читать man
-fork
-wait
-waitpid
-wait3, wait4 - struct rusage

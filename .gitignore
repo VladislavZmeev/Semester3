@@ -1,0 +1,6 @@
+/build/
+/.local-backup/
+/examples/*.bin
+*.o
+*.swp
+__pycache__/
